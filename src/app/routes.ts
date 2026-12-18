@@ -77,7 +77,7 @@ export const pages = [
     "/en/kvkk",
     "KVKK Aydınlatma Metni",
     "Data Protection Notice",
-    "İletişim formu, kişisel veriler ve ilgili kişi hakları.",
+    "İletişim kanalları, kişisel veriler ve ilgili kişi hakları.",
     "How enquiries are processed and your rights under Turkish data protection law.",
     "previews/0"
   ],
