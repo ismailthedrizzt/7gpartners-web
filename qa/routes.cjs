@@ -36,8 +36,8 @@ const err=[];
 
    // Production CSP blocks inline test scripts. Evaluate through the test driver.
    if(!await page.evaluate(()=>!!window.axe))await page.evaluate(require('node:fs').readFileSync(require.resolve('axe-core/axe.min.js'),'utf8'));
-   let report=await page.evaluate(async()=>{const a=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return a.violations.map(v=>[v.id,v.nodes[0]?.target])});
-   if(report.length)err.push(['axe',route,report]);
+   for(const viewport of [1440,390]){await page.setViewportSize({width:viewport,height:844});let report=await page.evaluate(async()=>{const a=await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa']}});return a.violations.map(v=>[v.id,v.nodes[0]?.target])});
+   if(report.length)err.push(['axe',route,viewport,report]);}
    await page.locator('header button').tap();await page.locator('header nav').waitFor();await page.keyboard.press('Escape');
    assert.equal(await page.locator('header button').getAttribute('aria-expanded'),'false');
    if(routes.slice(4,8).flat().includes(route)){

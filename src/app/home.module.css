@@ -207,3 +207,10 @@
 @media(max-width:370px){.header img{width:79px}.header .cta{padding:10px;gap:3px}}
 :global(html[lang=en]) .story h1{font-size:min(8.4vw,15svh,170px)}
 @media(max-width:800px){:global(html[lang=en]) .story h1{font-size:min(14vw,90px)}}
+/* Let the browser skip offscreen layout until the next section approaches. */
+@media (max-width:800px){
+  .services,.about,.footer:not(.compact){content-visibility:auto}
+  .services{contain-intrinsic-block-size:auto 890px}
+  .about{contain-intrinsic-block-size:auto 850px}
+  .footer:not(.compact){contain-intrinsic-block-size:auto 520px}
+}

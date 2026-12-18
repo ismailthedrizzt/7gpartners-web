@@ -106,10 +106,10 @@ export default function Home({en}:{en:boolean}) {
             </div>
           </div>)}
         </div>
-        <figure key={area.photo}><Image src={`/editorial/${area.photo}.webp`} fill sizes="(max-width: 800px) 90vw, 42vw" alt=""/></figure>
+        <figure key={area.photo}><Image src={`/editorial/${area.photo}.webp`} fill fetchPriority="low" sizes="(max-width: 800px) 90vw, 42vw" alt=""/></figure>
       </section>
       <section className={s.about} id="hakkimizda">
-        <figure><Image src="/previews/0.webp" alt={en ? "Galata Tower and the Istanbul skyline" : "Galata Kulesi ve İstanbul silüeti"} fill sizes="(max-width: 800px) 100vw, 45vw"/></figure>
+        <figure><Image src="/previews/0.webp" alt={en ? "Galata Tower and the Istanbul skyline" : "Galata Kulesi ve İstanbul silüeti"} fill fetchPriority="low" sizes="(max-width: 800px) 100vw, 45vw"/></figure>
         <div>
           <span className={s.label}>{en ? "About us" : "Hakkımızda"}</span>
           <h2>7G Partners</h2>
