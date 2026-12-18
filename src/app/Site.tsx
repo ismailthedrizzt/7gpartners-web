@@ -62,7 +62,7 @@ export function Footer({compact=false}:{compact?:boolean}) {
       <a href={pathFor(3,en)} className={s.label}><Orbit/> {en?"Contact":"İletişim"} <Arrow/></a>
       <h2>{en?"Let’s talk":"Birlikte konuşalım"}<span>.</span></h2>
       <div className={s.contact}>
-        <div><a href={pathFor(3,en)+"#enquiry"}>{email} <Arrow/></a><a href="tel:+905054461248">+90 505 446 12 48 <Arrow/></a></div>
+        <div><a href={"mailto:"+email}>{email} <Arrow/></a><a href="tel:+905054461248">+90 505 446 12 48 <Arrow/></a><a href="https://wa.me/905054461248" target="_blank" rel="noopener noreferrer">WhatsApp <Arrow/></a></div>
         <address>Reşitpaşa Mah. Posta Yolu Cad. No. 17A<br/>34467 Emirgan, Sarıyer / İstanbul</address>
       </div>
       <div className={s.bottom}>© 7G Partners<Policies/><a href="#baslangic">{en?"Back to top":"Başa dön"} <Arrow angle={-90}/></a></div>

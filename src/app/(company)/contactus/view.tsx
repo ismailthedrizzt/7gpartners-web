@@ -1,15 +1,15 @@
 import {Shell,Photo} from "../shared";
 import {Arrow,Orbit} from "../../Site";
 import {Suspense} from "react";
-import Enquiry from "./Enquiry";
+import WhatsApp from "./WhatsApp";
 import s from "../editorial.module.css";
 export default function Contact({en}:{en:boolean}){
   return <Shell contact en={en}>
     <section className={s.contact}>
       <div><small><Orbit/>{en ? "Contact" : "İletişim"}</small><h1>{en ? "Let’s" : "Birlikte"}<br/>{en ? "talk" : "konuşalım"}<span>.</span></h1>
         <a href="tel:+905054461248">+90 505 446 12 48 <Arrow/></a>
-        <a href="#enquiry">info@7gpartners.com <Arrow/></a>
-        <Suspense fallback={null}><Enquiry en={en}/></Suspense>
+        <a href="mailto:info@7gpartners.com">info@7gpartners.com <Arrow/></a>
+        <Suspense fallback={<a id="enquiry" href="https://wa.me/905054461248" target="_blank" rel="noopener noreferrer">WhatsApp <Arrow/></a>}><WhatsApp en={en}/></Suspense>
       </div>
       <div><Photo id={4} hero alt={en ? "Istanbul at dusk" : "Akşam ışığında İstanbul"}/>
         <address>Reşitpaşa Mah. Posta Yolu Cad. No. 17A<br/>34467 Emirgan, Sarıyer / İstanbul</address>
