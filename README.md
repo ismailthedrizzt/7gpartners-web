@@ -1,24 +1,7 @@
-# 7G Partners — website
+# 7G Partners
 
-Marketing site for 7G Partners, built with Next.js (App Router), TypeScript and Tailwind CSS.
+Next.js App Router, Turkish and English. Use Node 22 or 24 and npm ci. Run npm run dev for development. For a production rehearsal run npm run build, npx tsc --noEmit, npm run lint and npm start. Keep the server separate from a concurrent build.
 
-## Getting started
+The canonical host is www.7gpartners.com. Language pairs and search metadata live in src/app/routes.ts. The app serves 11 pages per language. Design studies live outside the App Router. Review the [launch checklist](docs/launch.md) before enabling email or changing any domains.
 
-```bash
-npm install
-npm run dev     # http://localhost:3000
-```
-
-## Scripts
-
-- `npm run dev` — development server
-- `npm run build` — production build
-- `npm start` — serve the production build
-- `npm run lint` — ESLint
-
-## Editing content
-
-All copy (company name, contact details, services, sectors, stats) lives in
-`src/content/site.ts`. Change it there and every section updates — no component
-edits needed. Contact form submissions open the visitor's email client via
-`mailto:`; swap in a form backend or API route when one is available.
+Original corporate marks belong to their respective owners. See [image sources](docs/assets.md) and public/licenses for notices.

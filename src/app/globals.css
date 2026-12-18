@@ -25,3 +25,16 @@
     @apply text-xs font-semibold uppercase tracking-[0.2em] text-gold;
   }
 }
+
+/* Progressive enhancement for native, same-origin navigations. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: exit-page 180ms ease-in both; }
+  ::view-transition-new(root) { animation: enter-page 360ms cubic-bezier(.25,.65,.25,1) both; }
+  ::view-transition-group(site-header) { animation-duration: 0s; }
+}
+@keyframes exit-page { to { opacity: 0; } }
+@keyframes enter-page { from { opacity: 0; transform: translateY(10px); } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

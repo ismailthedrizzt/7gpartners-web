@@ -1,0 +1,6 @@
+.local-backup-*
+docs/
+reference/
+qa/
+.env*
+.git/

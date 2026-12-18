@@ -1,0 +1,270 @@
+.page{
+  --space:clamp(72px,8vw,165px);
+  --rule:1px solid #113e352f;
+  background:var(--paper);color:var(--ink);
+  font-size:clamp(16px,1.24vw,23px);line-height:1.6;
+}
+.page :is(h1,h2,h3){font-weight:560;line-height:1.04;letter-spacing:-.063em;text-wrap:balance}
+.page h1{font-size:clamp(68px,8.6vw,176px);line-height:.98;letter-spacing:-.078em;margin:36px 0}
+.page h2{font-size:clamp(40px,4.5vw,95px)}
+.page h3{font-size:clamp(24px,2.2vw,46px);letter-spacing:-.045em}
+.page p{max-width:48ch;text-wrap:pretty}
+.page p+p{margin-top:1.2em}
+.page small,.page .kicker{font-size:12px;letter-spacing:.14em;font-weight:600;text-transform:uppercase}
+.page .kicker{min-height:44px}
+.page .kicker b{font-weight:400;color:#ad802a}
+.page a{font-weight:560}
+.page a:hover svg{translate:4px -3px}
+.page .kicker:hover svg{translate:-5px 0}
+.page figure{margin:0;isolation:isolate}
+.page img{transition:scale 1s cubic-bezier(.22,.7,.25,1)}
+.page .button{background:var(--ink);color:white;border-radius:36px;padding:17px 26px;gap:30px;font-size:15px}
+.page .button:hover{background:var(--accent);color:var(--ink)}
+.page .next,.end{display:flex;justify-content:space-between;align-items:center}
+.page .next{padding:48px var(--pad);border-top:var(--rule);gap:24px}
+.next a:last-child{font-size:clamp(20px,1.8vw,38px);letter-spacing:-.04em;gap:26px}
+.next small{display:block;color:#49635b}
+.end{padding:32px var(--pad);font-size:14px}
+.profile,.cover,.plan,.property,.digital,.contact{
+  display:grid;grid-template-columns:42% 50%;justify-content:space-between;padding:var(--space) var(--pad);
+}
+.profile h2,.plan h2,.property h2{margin-top:26px}
+.profile p:first-child,.sales p,.digital p,.risk>p,.about p{
+  font-size:clamp(21px,1.9vw,40px);line-height:1.38;letter-spacing:-.035em;max-width:34ch
+}
+.profile a,.digital div>a:last-child,.contact>div:nth-child(2)>a{border-bottom:1px solid;margin-top:36px;padding-bottom:6px;font-size:16px}
+.about,.sales{position:relative;isolation:isolate;background:#081e19;color:white;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(580px,76svh,960px);padding:6vw var(--pad);overflow:hidden}
+.page :is(.about,.sales) figure{position:absolute;inset:0;z-index:-2}
+.about:after,.sales:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#061c18dc,#061c1840 78%),linear-gradient(transparent 40%,#05191695)}
+.about small,.sales .kicker,.digital .kicker{color:var(--accent)}
+.about p{max-width:36ch}
+.office{padding:0 var(--pad) var(--space)}
+.office figure{height:34vw}
+.directory{padding:6vw var(--pad) var(--space)}
+.directory h1{margin:0 0 5vw}
+ .sales{justify-content:center;min-height:clamp(640px,calc(100svh - var(--bar)),1050px)}
+.sales h1{font-size:8.1vw}
+.sales p{max-width:32ch}
+.plan>div{position:sticky;top:calc(var(--bar) + 50px);align-self:start}
+.plan li{padding:36px 0;border-top:var(--rule)}
+.plan li:first-child{padding-top:0;border:0}
+.plan li:last-child{padding-bottom:0}
+.plan p,.property p{margin-top:20px}
+.digital{padding:0 0 0 var(--pad);align-items:stretch;grid-template-columns:49% 48%;background:#081e1c;color:white}
+.digital>div{padding:var(--space) 0}
+.digital h1{font-size:8vw}
+.digital p{max-width:26ch}
+.flow{padding:var(--space) var(--pad)}
+.flow h2{margin-top:24px}
+.flow>div{display:flex;align-items:center;justify-content:space-between;margin:4vw 0;border-block:var(--rule);padding:3vw 0}
+.flow svg{height:3vw;width:3vw;color:#996b16}
+.flow p{margin-left:auto;max-width:58ch}
+.risk{display:grid;grid-template-columns:60% 36%;justify-content:space-between;padding:4vw var(--pad) 0;background:#e3ebe7}
+.risk h1{font-size:7.8vw}
+.risk>a{grid-column:1/-1;justify-self:start}
+.risk>p{align-self:end;margin-bottom:36px;font-size:clamp(19px,1.55vw,32px)}
+.risk figure{grid-column:1/-1;height:32vw;margin-top:2vw}
+.risk img{object-position:50% 45%}
+.cover{background:#e3ebe7}
+.cover details{border-top:var(--rule)}
+.cover details:last-child{border-bottom:var(--rule)}
+.cover summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:clamp(22px,2vw,40px);letter-spacing:-.04em;font-weight:550;list-style:none}
+.cover summary::-webkit-details-marker{display:none}
+.cover svg{transition:rotate .4s}
+.cover details[open] svg{rotate:180deg}
+.cover p{padding-bottom:30px}
+.estate{padding:4vw var(--pad) 0;background:#f0ebe2}
+.estate h1{font-size:8.6vw;margin-bottom:-.07em;position:relative;z-index:1}
+.estate figure{height:41vw;margin:0 calc(-1 * var(--pad))}
+.property{align-items:center;grid-template-columns:43% 48%;background:#f0ebe2}
+.property figure{height:42vw}
+.contact{min-height:calc(100svh - var(--bar));padding-block:5vw;grid-template-columns:48% 43%;align-items:center}
+.contact h1{font-size:7.5vw}
+.contact>div:first-child>a{display:flex;justify-content:space-between;max-width:19em;font-size:clamp(21px,1.9vw,38px);letter-spacing:-.035em;border-top:var(--rule);padding:12px 0}
+.contact figure{height:35vw;margin-bottom:28px}
+.contact address{font-style:normal}
+.contact>div:nth-child(2)>a{margin-top:14px}
+.enquiry{margin-top:34px;max-width:450px}
+.enquiry label{display:block;font-weight:550;font-size:15px}
+.enquiry select{display:block;margin:8px 0 20px;width:100%;border:1px solid #81938e;background:transparent;padding:14px;color:inherit;font-size:16px}
+.enquiry p{font-size:14px;color:#435d54;margin-top:14px}
+@keyframes enter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes settle{from{scale:1.075}to{scale:1}}
+@keyframes travel{from{transform:translateX(-28px);opacity:.2}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+  .page h1,.cover details[open] p{animation:enter .6s cubic-bezier(.23,.78,.3,1) both}
+  .sales img,.about img,.digital img,.estate img{animation:settle 4.8s ease-out both}
+  @supports (animation-timeline:view()){
+    .plan li,.property>div,.risk figure,.profile>div,.office figure,.flow svg{
+      animation:enter linear both;animation-timeline:view();animation-range:entry 0% entry 55%;
+    }
+    .flow svg{animation-name:travel}
+  }
+}
+
+@media(max-width:800px){
+  .page{--space:54px}
+  .page h1{font-size:12vw;margin:22px 0}
+  .page h2{font-size:9.4vw}
+  .page small,.page .kicker{font-size:10.5px}
+  .page .next{align-items:flex-start;flex-direction:column;padding-block:34px;gap:32px}
+  .next a:last-child{width:100%;justify-content:space-between}
+  .profile,.cover,.plan,.property,.digital,.contact,.risk{display:flex;flex-direction:column;gap:32px}
+  .sales,.about{min-height:clamp(520px,74svh,780px);padding:50px var(--pad);justify-content:flex-end}
+  .sales h1{font-size:11.8vw}
+  .sales p,.digital p,.risk>p,.about p{font-size:20px}
+  .about img{object-position:68% center}
+  .office figure{height:66vw}
+  .directory{padding-top:28px}
+  .directory h1{margin-bottom:38px;font-size:14vw}
+  .plan>div{position:static}
+  .plan h2 br{display:none}
+  .digital{padding:0;gap:0}
+  .digital>div{padding:32px var(--pad) 46px}
+  .digital h1{font-size:15vw}
+  .digital figure,.risk figure,.estate figure,.property figure,.contact figure{width:100%;height:70vw}
+  .flow>div{flex-direction:column;align-items:flex-start;gap:16px;margin-block:32px;padding-block:26px}
+  .flow svg{width:25px;height:25px;rotate:90deg}
+  .risk{gap:0;padding-top:28px}
+  .risk>p{align-self:start;margin-bottom:28px}
+  .risk h1{font-size:11.7vw}
+  .estate{padding:28px 0 0}
+  .estate>a,.estate h1{margin-left:var(--pad)}
+  .estate h1{font-size:12vw;margin-bottom:30px}
+  .estate figure{margin:0}
+  .property,.contact{align-items:stretch}
+  .property figure{order:2}
+  .contact{padding-block:42px;gap:48px}
+  .contact h1{font-size:15vw}
+  .enquiry{margin-top:22px}
+}
+
+/* A shared photographic stage for the service index */
+.directory{background:#f5f5ef}
+.directory h1{font-weight:540;letter-spacing:-.075em}
+.index{position:relative;padding-left:46%}
+.page .index a{display:grid;grid-template-columns:2em 1fr auto;gap:1vw;border-top:var(--rule);width:100%;padding:2.3vw 0;align-items:center}
+.index a:last-child{border-bottom:var(--rule)}
+.index h2{font-size:clamp(25px,2.55vw,58px);line-height:1.1;letter-spacing:-.05em}
+.index p{font-size:clamp(14px,1.08vw,20px);margin-top:10px;color:#485953;font-weight:420}
+.index small{font-variant-numeric:tabular-nums;color:#536960}
+.index figure{position:absolute;inset:0 59% 0 0;opacity:0;transition:opacity .45s;pointer-events:none}
+.index img{scale:1.05}
+.index [data-current=true] figure{opacity:1;z-index:1}
+.index [data-current=true] img{scale:1}
+.index a svg{border-radius:50%;border:1px solid #a7b5ae;width:44px;height:44px;padding:10px;transition:rotate .4s,background .3s,color .3s}
+.index [data-current=true] svg{background:var(--ink);color:white;rotate:45deg}
+.index a:hover svg{translate:none}
+.about img{object-position:50% 34%}
+.about h1{font-weight:600}
+.profile>div:nth-child(2){margin-top:4vw}
+.office figure{height:38vw}
+.office{padding:0 0 0 17vw;background:linear-gradient(transparent 72%,var(--ink) 72%)}
+/* Trade and distribution */
+.sales{justify-content:flex-end;padding-block:5vw}
+.sales h1{margin-block:22px 30px;letter-spacing:-.07em}
+.sales .jump{margin-top:32px;border-bottom:1px solid #e5c694;font-size:15px;padding-bottom:6px}
+.sales .jump:hover{color:var(--accent)}
+.plan ol{counter-reset:stage}
+.plan li{counter-increment:stage;position:relative;padding-left:3.5em}
+.plan li:before{content:counter(stage,decimal-leading-zero);position:absolute;left:0;font-weight:560;font-size:.78em;color:#6c6042;line-height:2.3}
+.plan h2{font-size:clamp(40px,5.5vw,104px)}
+/* Digital workflow */
+.digital{background:#071b1e;grid-template-columns:45% 55%}
+.digital>div{padding-right:2.5vw}
+.digital img{object-position:53% center}
+.digital>figure:after{position:absolute;inset:0;content:"";box-shadow:inset 25px 0 54px -40px #001713}
+.flow{display:flow-root}
+.flow figure{width:40%;height:20vw;float:left}
+.flow p{width:53%}
+.flow>div{border-color:#799790}
+.flow svg{color:#376d63}
+/* Risk analysis */
+.risk{background:#dfe9e5;grid-template-columns:49% 46%;grid-template-rows:auto auto 1fr;padding-block:6vw;align-content:center}
+.risk h1{font-size:6vw;line-height:1.01}
+.risk figure{grid-column:2;grid-row:1/4;margin:0;height:42vw;max-height:780px}
+.risk img{object-position:45% center}
+.risk>a{grid-column:1;align-self:start}
+.risk>p{align-self:start;padding-top:2.2vw;border-top:1px solid #79958b;margin:0}
+.cover{background:var(--paper)}
+.cover h2 span{color:#927030}
+.cover summary:focus-visible,.enquiry select:focus-visible{outline:3px solid #785410;outline-offset:4px}
+.cover summary:hover{color:#356c5d}
+/* Property */
+.estate h1{font-size:7.75vw;line-height:1;margin:2vw 0 3.2vw}
+.estate h1 em{font-family:var(--property-serif),Georgia,serif;font-weight:400;letter-spacing:-.065em;margin-left:14vw}
+.estate figure{height:47vw}
+.estate img{object-position:50% 56%}
+.property figure{height:36vw;width:92%}
+.contact small{display:flex;align-items:center;gap:12px}
+.contact small svg{color:#906922}
+.contact figure{height:39vw}
+.contact>div:first-child>a:hover{color:#396d5f}
+.contact h1{margin-top:26px}
+.enquiry select{cursor:pointer}
+.end a{min-height:44px}
+.page .next a:last-child:hover svg{translate:5px 0}
+.page .next a:last-child:hover{color:#366757}
+@media(max-width:800px){
+  .page h1{letter-spacing:-.065em}
+  .directory h1{font-size:14vw}
+  .index{padding:0}
+  .page .index a{position:relative;grid-template-columns:1fr auto;gap:18px;padding:24px 0 30px}
+  .index small{position:absolute;z-index:2;top:24px;left:0;background:var(--ink);color:white;padding:7px 14px}
+  .index figure{grid-column:1/-1;grid-row:1;position:relative;inset:auto;opacity:1;height:48vw}
+  .index img{scale:1}
+  .index h2{font-size:clamp(24px,6.7vw,42px)}
+  .index a svg{align-self:start;width:38px;height:38px}
+  .about img{object-position:25% center}
+  .profile>div:nth-child(2){margin-top:0}
+  .office{padding-left:var(--pad)}
+  .office figure{height:72vw}
+  .sales{padding-block:56px}
+  .plan li{padding-left:2.35em}
+  .digital>div{padding-right:var(--pad)}
+  .flow figure,.flow p,.property figure{width:100%}
+  .flow figure{height:55vw;float:none;margin-bottom:28px}
+  .risk{padding-block:32px 0}
+  .risk h1{font-size:11.6vw}
+  .risk>p{padding-top:18px}
+  .risk figure{margin-top:30px;height:78vw}
+  .estate h1{font-size:12vw;margin:24px 0 32px var(--pad)}
+  .estate h1 em{margin-left:5vw}
+  .estate figure,.property figure{height:76vw}
+  .contact figure{height:68vw}
+}
+
+@media(prefers-reduced-motion:no-preference){
+  .risk figure,.digital figure,.estate figure,.contact figure{animation:expose .85s cubic-bezier(.2,.65,.25,1) both}
+  @supports (animation-timeline:view()) {
+    .about figure,.sales figure,.estate figure,.property figure,.office figure{animation:none}
+    .about img,.sales img,.estate img,.office img,.property img{
+      animation:depth linear both;animation-timeline:view();
+    }
+  }
+}
+@keyframes expose{
+  from{clip-path:polygon(0 0,16% 0,0 100%,0 100%)}
+  to{clip-path:polygon(0 0,116% 0,100% 100%,0 100%)}
+}
+@keyframes depth{
+  from{transform:translateY(-3%) scale(1.07)}
+  to{transform:translateY(3%) scale(1.07)}
+}
+
+.enquiry{scroll-margin-top:100px}
+.enquiry :is(input,textarea){display:block;width:100%;padding:11px 12px;border:1px solid #81938e;background:transparent;color:inherit;font-size:16px;margin:6px 0 14px;font-weight:400}
+.enquiry fieldset{min-width:0}
+.enquiry p a{text-decoration:underline}
+.enquiry button{margin-top:20px}
+.enquiry button:disabled{opacity:.65}
+.enquiry p[role=status]{font-weight:600;color:var(--ink)}
+.end{gap:16px;flex-wrap:wrap}
+:global(html[lang=en]) .sales h1{font-size:min(7.1vw,138px)}
+:global(html[lang=en]) .digital h1{font-size:min(5.8vw,108px)}
+:global(html[lang=en]) .risk h1{font-size:min(5vw,96px)}
+@media(max-width:800px){
+ :global(html[lang=en]) .sales h1{font-size:8.25vw}
+ :global(html[lang=en]) .digital h1{font-size:11.2vw}
+ :global(html[lang=en]) .risk h1{font-size:10vw}
+}
